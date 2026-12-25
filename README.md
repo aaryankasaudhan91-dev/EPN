@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="EPN: Finds learning gaps. Teachers approve what the AI writes." width="100%" />
+</p>
+
 # 🎓 Educational Productivity Network (EPN)
 
 > **AI-powered adaptive learning platform** that monitors student performance, diagnoses learning gaps, auto-generates personalized study materials, adapts curriculum pathways, and provides teacher oversight via Human-in-the-Loop (HITL) approvals.
